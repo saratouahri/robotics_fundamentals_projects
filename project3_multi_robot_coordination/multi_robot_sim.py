@@ -1,8 +1,3 @@
-"""
-Project 3: Multi-Robot Coordination Simulator
-Demonstrates: Formation Control, Task Allocation, Collision Avoidance, Swarm Behaviors
-"""
-
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, FancyArrow

@@ -1,8 +1,3 @@
-"""
-Project 2: Mobile Robot Navigation Simulator
-Demonstrates: Path Planning (A*), Obstacle Avoidance, Differential Drive Kinematics, Localization
-"""
-
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, Circle, Polygon
